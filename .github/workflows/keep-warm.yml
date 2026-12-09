@@ -16,9 +16,9 @@ on:
         description: 'Optional override for the n8n public URL'
         required: false
         default: ''
-  # schedule:
+  schedule:
   #   # Runs every 4 minutes, Monday through Friday, 09:00 - 18:00 UTC
-  #   - cron: '*/4 9-18 * * 1-5'
+    - cron: '*/4 9-18 * * 1-5'
 
 jobs:
   warm-instance:
